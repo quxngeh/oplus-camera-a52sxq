@@ -1,0 +1,9 @@
+12-14 12:00:11.784 18298 18298 W OCAM_h3_BaseMode: isReadyToCapture, decisionResult is null or mCameraId not matched, so return
+12-14 12:00:11.825  1440  8180 I cameraserver: Camera provider 'android.hardware.camera.provider.ICameraProvider/internal/0-1' has died; removing it
+12-14 12:00:11.825  1440 18406 E Camera3-Device: Camera 0: sendRequestsBatch: RequestThread: Unable to submit capture request 359 to HAL device: Broken pipe (-32)
+12-14 12:11:28.687  8958  9087 E CameraUnit, Camera2Impl: takePicture, captureBurst request to HAL, repeating: false, isCaptureRequest: true
+12-14 12:11:29.319  8958  9040 E CameraUnit, ConsumerImpl: onHalPictureImageArrived, FirstCaptureImageArrived
+12-14 12:11:29.422  8958  9040 E CameraUnit, ConsumerImpl: onApsJpegArrived, image orientation: 90
+12-14 12:11:29.424  8958  8958 W OCAM_CaptureProcessor: completeCapture, capture: 1, success: true, mForegroundCaptureId: 1
+12-14 12:11:29.424  8958  9161 E OCAM_CaptureFailInfoUtil: writeLostDetailReason reason is insert_media_fail，timeStamp is  1161719486309
+12-14 12:11:29.428  8958  9161 E OCAM_CaptureFailInfoUtil: writeLostDetailReason reason is wait_thumbnail，timeStamp is  1161719486309

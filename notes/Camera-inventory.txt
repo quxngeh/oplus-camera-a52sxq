@@ -1,0 +1,1051 @@
+APK and Camera Unit SDK native inventory
+
+Entries 1–36 are packaged. The rest are external candidates from static load names and the APS client family. Presence does not establish use or linker namespace access.
+
+ 1  lib/arm64-v8a/libgallery_fileextender.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+ 2  lib/arm64-v8a/libmpbase.so
+    DT_NEEDED  libc.so
+ 3  lib/arm64-v8a/libYuvUtil.so
+    DT_NEEDED  liblog.so, libandroid.so, libjnigraphics.so, libEGL.so, libGLESv1_CM.so, libz.so, libc.so, libm.so, libstdc++.so, libdl.so
+ 4  lib/arm64-v8a/liblibCommonUtils.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+ 5  lib/arm64-v8a/libmmkv.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+ 6  lib/arm64-v8a/libNativeWindowJNI.so
+    DT_NEEDED  liblog.so, libandroid.so, libjnigraphics.so, libGLESv2.so, libz.so, libEGL.so, libnativewindow.so, libc.so, libm.so, libdl.so
+ 7  lib/arm64-v8a/libJniMetaTransform.so
+    DT_NEEDED  liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+ 8  lib/arm64-v8a/libscan_engine_decode.so
+    DT_NEEDED  liblog.so, libandroid.so, libtensorflowlite.so, libjnigraphics.so, libc.so, libz.so, libdl.so, libm.so
+ 9  lib/arm64-v8a/libimage-native-lib.so
+    DT_NEEDED  libopencv_java4.so, liblog.so, libGLESv2.so, libGLESv3.so, libEGL.so, libandroid.so, libjnigraphics.so, libm.so, libc++_shared.so, libdl.so, libc.so
+10  lib/arm64-v8a/libApsTiltShifPreviewJni.so
+    DT_NEEDED  libTiltShiftPre.so, liblog.so, libandroid.so, libjnigraphics.so, libEGL.so, libGLESv1_CM.so, libGLESv3.so, libz.so, libc.so, libm.so, libdl.so
+11  lib/arm64-v8a/libTiltShiftPre.so
+    DT_NEEDED  liblog.so, libGLESv3.so, libEGL.so, libdl.so, libc.so, libm.so
+12  lib/arm64-v8a/libApsFaceBeautyPreviewJni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libjnigraphics.so, libEGL.so, libGLESv1_CM.so, libGLESv3.so, libz.so, libc.so, libm.so, libdl.so
+13  lib/arm64-v8a/libtensorflowlite.so
+    DT_NEEDED  libm.so, liblog.so, libdl.so, libc.so
+14  lib/arm64-v8a/libwatermark_photo.so
+    DT_NEEDED  liblog.so, libc.so, libm.so, libdl.so
+15  lib/arm64-v8a/libOPAlgoCamResize.so
+    DT_NEEDED  liblog.so, libdl.so, libc.so, libm.so
+16  lib/arm64-v8a/libWaterMark-Jni.so
+    DT_NEEDED  libwatermark_photo.so, liblog.so, libandroid.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+17  lib/arm64-v8a/libFormatConverter.so
+    DT_NEEDED  liblog.so, libandroid.so, libjnigraphics.so, libGLESv2.so, libz.so, libEGL.so, libnativewindow.so, libc.so, libm.so, libdl.so
+18  lib/arm64-v8a/libpreview_show.so
+    DT_NEEDED  liblog.so, libandroid.so, libjnigraphics.so, libGLESv2.so, libEGL.so, libnativewindow.so, libz.so, libc.so, libm.so, libdl.so
+19  lib/arm64-v8a/libColorMark.so
+    DT_NEEDED  libc++_shared.so, liblog.so, libdl.so, libstdc++.so, libz.so, libc.so, libm.so
+20  lib/arm64-v8a/libarcsoft_gpuvideobokeh_advanced.so
+    DT_NEEDED  liblog.so, libGLESv3.so, libEGL.so, libnativewindow.so, libm.so, libdl.so, libc.so
+21  lib/arm64-v8a/libIccProfileJni.so
+    DT_NEEDED  libjpeg.so, libexif-jpeg-aps.so, liblog.so, libandroid.so, libjnigraphics.so, libz.so, libc.so, libm.so, libdl.so
+22  lib/arm64-v8a/libmedia_breakpad_jni.so
+    DT_NEEDED  liblog.so, libc.so, libm.so, libdl.so
+23  lib/arm64-v8a/libGradienterNativeLib.so
+    DT_NEEDED  libandroid.so, libc.so, liblog.so, libjnigraphics.so, libz.so, libdl.so, libm.so, libEGL.so, libGLESv2.so
+24  lib/arm64-v8a/libSplashBufferUtils.so
+    DT_NEEDED  libOPAlgoCamResize.so, libandroid.so, liblog.so, libm.so, libdl.so, libc.so
+25  lib/arm64-v8a/liblicense-checker-jni.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+26  lib/arm64-v8a/libnaiveEngine.so
+    DT_NEEDED  libandroid.so, liblog.so, libGLESv3.so, libEGL.so, libjnigraphics.so, libdl.so, libm.so, libc.so
+27  lib/arm64-v8a/libopencv_java4.so
+    DT_NEEDED  libdl.so, libm.so, liblog.so, libjnigraphics.so, libz.so, libmediandk.so, libc.so, libc++_shared.so
+28  lib/arm64-v8a/libjpeg.so
+    DT_NEEDED  libm.so, libdl.so, libc.so
+29  lib/arm64-v8a/libc++_shared.so
+    DT_NEEDED  libc.so, libm.so, libdl.so
+30  lib/arm64-v8a/libexif-jpeg-aps.so
+    DT_NEEDED  libc++.so, libc.so, libm.so, libdl.so
+31  lib/arm64-v8a/libjl_ota_auth.so
+    DT_NEEDED  liblog.so, libandroid.so, libm.so, libdl.so, libc.so
+32  lib/arm64-v8a/libempty.so
+    DT_NEEDED  libWaterMark-Jni.so, libwatermark_photo.so, libm.so, libdl.so, libc.so
+33  lib/arm64-v8a/libaiunit_sdk_core.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+34  lib/arm64-v8a/libcolor_select.so
+    DT_NEEDED  libColorMark.so, libc++_shared.so, liblog.so, libandroid.so, libjnigraphics.so, libm.so, libdl.so, libc.so
+35  lib/arm64-v8a/libc++.so
+    DT_NEEDED  libc.so, libm.so, libdl.so
+36  lib/arm64-v8a/liblibBufferUtils.so
+    DT_NEEDED  libandroid.so, libjnigraphics.so, libGLESv3.so, libEGL.so, libnativewindow.so, liblog.so, libm.so, libdl.so, libc.so
+37  my_product/lib64/libAPSClient-alog-jni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+38  my_product/lib64/libAPSClient-cmd-jni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+39  my_product/lib64/libAPSClient-jni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+40  my_product/lib64/libAncFilter_jni.so
+    DT_NEEDED  liblog.so, libm.so, libdl.so, libc.so
+41  my_product/lib64/libAncHumBokeh-jni.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libm.so, libdl.so, libc.so
+42  my_product/lib64/libAncHumanDoubleExposure-jni.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libEGL.so, libGLESv3.so, libandroid.so, libm.so, libdl.so, libc.so
+43  my_product/lib64/libAncHumanRetain-jni_v2.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libEGL.so, libGLESv3.so, libandroid.so, libm.so, libdl.so, libc.so
+44  my_product/lib64/libAncHumanSegFigureFusion-jni.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libEGL.so, libGLESv3.so, libandroid.so, libm.so, libdl.so, libc.so
+45  my_product/lib64/libAncHumanVideo-jni.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libm.so, libdl.so, libc.so
+46  my_product/lib64/libApsAICompositionJni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libdl.so, libc.so, libm.so
+47  my_product/lib64/libApsAITranslateJni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libdl.so, libc.so, libm.so
+48  my_product/lib64/libApsSuperEISPreviewJni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libjnigraphics.so, libEGL.so, libGLESv1_CM.so, libGLESv3.so, libz.so, libc.so, libm.so, libdl.so
+49  my_product/lib64/libAvatarEngineRender.so
+    DT_NEEDED  liblog.so, libdl.so, libandroid.so, libz.so, libGLESv3.so, libEGL.so, libstdc++.so, libm.so, libc.so
+50  my_product/lib64/libAvatarEngineRenderNative.so
+    DT_NEEDED  libAvatarEngineRender.so, liblog.so, libdl.so, libandroid.so, libz.so, libGLESv3.so, libEGL.so, libstdc++.so, libm.so, libc.so
+51  my_product/lib64/libCombineLutJni.so
+    DT_NEEDED  libCombineLut.so, liblog.so, libandroid.so, libjnigraphics.so, libEGL.so, libGLESv1_CM.so, libGLESv3.so, libz.so, libc.so, libm.so, libstdc++.so, libdl.so
+52  my_product/lib64/libHdrTransform-platform-jni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+53  my_product/lib64/libMsEffectSdk.so
+    DT_NEEDED  libvndksupport.so, libandroid.so, libjnigraphics.so, liblog.so, libm.so, libdl.so, libc.so
+54  my_product/lib64/libPalette-Jni.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libjnigraphics.so, libGLESv2.so, libEGL.so, libnativewindow.so, libdl.so, libc.so, libm.so
+55  my_product/lib64/libarcsoft_panorama_burstcapture.so
+    DT_NEEDED  liblog.so, libdl.so, libc.so, libm.so
+56  my_product/lib64/libarcsoft_wideselfie.so
+    DT_NEEDED  libmpbase.so, liblog.so, libc.so, libm.so
+57  my_product/lib64/libjni_burstpmk.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libandroid.so, libc.so, libm.so, libstdc++.so, libdl.so, libmpbase.so, libarcsoft_panorama_burstcapture.so
+58  my_product/lib64/libjni_wideselfie.so
+    DT_NEEDED  libjnigraphics.so, liblog.so, libandroid.so, libc.so, libm.so, libstdc++.so, libdl.so, libarcsoft_wideselfie.so
+59  my_product/lib64/liblivephoto.frc.jni.so
+    DT_NEEDED  libvndksupport.so, libmpbase.so, liblog.so, libandroid.so, libjnigraphics.so, libnativewindow.so, libc.so, libm.so, libdl.so
+60  my_product/lib64/libmpbase.so
+    DT_NEEDED  libc.so
+61  my_product/lib64/libsingle_camera_bokeh2_native.so
+    DT_NEEDED  liblog.so, libGLESv3.so, libEGL.so, libnativewindow.so, libmpbase.so, libm.so, libdl.so, libc.so
+62  my_product/lib64/libsingle_camera_bokeh_native.so
+    DT_NEEDED  liblog.so, libGLESv3.so, libEGL.so, libnativewindow.so, libmpbase.so, libm.so, libdl.so, libc.so
+63  my_product/lib64/libst_mobile.so
+    DT_NEEDED  libz.so, libGLESv2.so, libEGL.so, liblog.so, libm.so, libc.so, libdl.so
+64  my_product/lib64/libst_sticker_jni.so
+    DT_NEEDED  liblog.so, libst_mobile.so, libandroid.so, libGLESv3.so, libEGL.so, libm.so, libdl.so, libc.so
+65  system_ext/lib64/libAPSClient-cmd-jni-extension.oplus.so
+    DT_NEEDED  libvndksupport.so, liblog.so, libandroid.so, libnativewindow.so, libjnigraphics.so, libc.so, libm.so, libdl.so
+66  system_ext/lib64/libapssuspend-jni.oplus.so
+    DT_NEEDED  liblog.so, libbase.so, libbinder_ndk.so, android.system.suspend-V1-ndk.so, libc++.so, libc.so, libm.so, libdl.so
+67  system_ext/lib64/libc++_shared.so
+    DT_NEEDED  libc.so, libdl.so
+
+Strong imports missing from direct providers when resolving APK libraries first
+libapssuspend-jni.oplus.so ['_ZNSt3__113__hash_memoryEPKvm', '_ZNSt3__122__libcpp_verbose_abortEPKcz']
+Both imports are exported by donor system/lib64/libc++.so. The actual resolution depends on linker namespaces.
+
+Vendor tag descriptors reported by the live camera service
+
+0x80000000 (private_property) with type 0 (byte) defined in section org.codeaurora.qcamera3.internal_private
+0x80010000 (aec_speed) with type 2 (float) defined in section org.codeaurora.qcamera3.aec_convergence_speed
+0x80020000 (strength) with type 1 (int32) defined in section org.codeaurora.qcamera3.sharpness
+0x80020001 (range) with type 1 (int32) defined in section org.codeaurora.qcamera3.sharpness
+0x80030000 (level) with type 1 (int32) defined in section org.codeaurora.qcamera3.contrast
+0x80040000 (use_iso_exp_priority) with type 3 (int64) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80040001 (use_iso_value) with type 1 (int32) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80040002 (select_priority) with type 1 (int32) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80040003 (iso_available_modes) with type 1 (int32) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80040004 (exposure_time_range) with type 3 (int64) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80040005 (use_gain_value) with type 2 (float) defined in section org.codeaurora.qcamera3.iso_exp_priority
+0x80050000 (enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.histogram
+0x80050001 (buckets) with type 1 (int32) defined in section org.codeaurora.qcamera3.histogram
+0x80050002 (max_count) with type 1 (int32) defined in section org.codeaurora.qcamera3.histogram
+0x80050003 (stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.histogram
+0x80050004 (stats_type) with type 1 (int32) defined in section org.codeaurora.qcamera3.histogram
+0x80060000 (enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060001 (width) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060002 (height) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060003 (r_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060004 (g_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060005 (b_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80060006 (stats_type) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_grid
+0x80070000 (enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070001 (width) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070002 (height) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070003 (r_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070004 (g_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070005 (b_stats) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070006 (stats_type) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070007 (roi_be_x) with type 2 (float) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070008 (roi_be_y) with type 2 (float) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80070009 (roi_be_width) with type 2 (float) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x8007000a (roi_be_height) with type 2 (float) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x8007000b (bitDepth) with type 1 (int32) defined in section org.codeaurora.qcamera3.bayer_exposure
+0x80080000 (instant_aec_mode) with type 1 (int32) defined in section org.codeaurora.qcamera3.instant_aec
+0x80080001 (instant_aec_available_modes) with type 1 (int32) defined in section org.codeaurora.qcamera3.instant_aec
+0x80090000 (awb_speed) with type 2 (float) defined in section org.codeaurora.qcamera3.awb_convergence_speed
+0x800a0000 (mode) with type 0 (byte) defined in section org.codeaurora.qcamera3.ae_bracket
+0x800a0001 (num_frames) with type 1 (int32) defined in section org.codeaurora.qcamera3.ae_bracket
+0x800a0002 (exposure_values) with type 1 (int32) defined in section org.codeaurora.qcamera3.ae_bracket
+0x800b0000 (enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.jpeg_encode_crop
+0x800b0001 (rect) with type 1 (int32) defined in section org.codeaurora.qcamera3.jpeg_encode_crop
+0x800b0002 (roi) with type 1 (int32) defined in section org.codeaurora.qcamera3.jpeg_encode_crop
+0x800c0000 (dynamic_black_level_pattern) with type 2 (float) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0001 (is_mono_only) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0002 (sensor_mode_index) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0003 (EEPROMInformation) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0004 (integration_information) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0005 (mountAngle) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0006 (cameraPosition) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0007 (sensor_mode_info) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0008 (sensor_pdaf_info) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c0009 (current_mode) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c000a (targetFPS) with type 1 (int32) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c000b (DepthConversionLibInfo) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800c000c (sensorCaps) with type 0 (byte) defined in section org.codeaurora.qcamera3.sensor_meta_data
+0x800d0000 (use_av_timer) with type 0 (byte) defined in section org.codeaurora.qcamera3.av_timer
+0x800e0000 (enableShadingCorrection) with type 0 (byte) defined in section org.codeaurora.qcamera3.shadingCorrection
+0x800f0000 (enableSWPDPC) with type 0 (byte) defined in section org.codeaurora.qcamera3.SWPDPC
+0x80100000 (inSensorSHDRMode) with type 0 (byte) defined in section org.codeaurora.qcamera3.inSensorSHDRMode
+0x80110000 (hvxSHDRSupported) with type 0 (byte) defined in section org.codeaurora.qcamera3.hvxSHDRMode
+0x80110001 (isRawBuffersRequired) with type 0 (byte) defined in section org.codeaurora.qcamera3.hvxSHDRMode
+0x80120000 (AECStatsControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120001 (AWBStatsControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120002 (AFStatsControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120003 (AFDStatsControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120004 (IHistStatsControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120005 (AECFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120006 (AWBFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120007 (AFFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120008 (DigitalGainControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120009 (AWBWarmstartGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012000a (AWBWarmstartCCT) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012000b (AWBFrameControlRGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012000c (AWBFrameControlGGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012000d (AWBFrameControlBGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012000e (AWBFrameControlCCT) with type 1 (int32) defined in section org.quic.camera2.statsconfigs
+0x8012000f (AWBDecisionAfterTC) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120010 (HistNodeLTCRatioIndex) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120011 (AECStartUpSensitivity) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120012 (AECSensitivity) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120013 (AECExposureTime) with type 3 (int64) defined in section org.quic.camera2.statsconfigs
+0x80120014 (AECLinearGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120015 (AECLuxIndex) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120016 (FOVCFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120017 (MultiCamera3ASyncType) with type 1 (int32) defined in section org.quic.camera2.statsconfigs
+0x80120018 (QLLFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x80120019 (QLLAWBSnapshotControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x8012001a (IFOVCFrameControl) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x8012001b (isAFLock) with type 0 (byte) defined in section org.quic.camera2.statsconfigs
+0x8012001c (ratioLongtoShort) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012001d (ratioLongtoSafe) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012001e (ratioSafetoShort) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x8012001f (compenADRCGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80120020 (compenDarkBoostGain) with type 2 (float) defined in section org.quic.camera2.statsconfigs
+0x80130000 (OEMIFEIQSetting) with type 0 (byte) defined in section org.quic.camera2.iqsettings
+0x80130001 (OEMBPSIQSetting) with type 0 (byte) defined in section org.quic.camera2.iqsettings
+0x80130002 (OEMIPEIQSetting) with type 0 (byte) defined in section org.quic.camera2.iqsettings
+0x80140000 (HDRVideoMode) with type 0 (byte) defined in section org.quic.camera2.streamconfigs
+0x80150000 (OEMJPEGLumaQuantizationTable) with type 0 (byte) defined in section org.quic.camera2.jpegquantizationtables
+0x80150001 (OEMJPEGChromaQuantizationTable) with type 0 (byte) defined in section org.quic.camera2.jpegquantizationtables
+0x80160000 (sensor_register_control) with type 1 (int32) defined in section org.quic.camera2.sensor_register_control
+0x80170000 (ICAInPerspectiveTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170001 (ICAInGridOut2InTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170002 (ICAInGridIn2OutTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170003 (ICAInInterpolationParams) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170004 (ICARefPerspectiveTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170005 (ICARefGridTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170006 (ICARefInterpolationParams) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170007 (ICAReferenceParams) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170008 (ICAReferenceParamsLookAhead) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80170009 (ICAInPerspectiveTransformLookAhead) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x8017000a (ICAInGridTransformLookahead) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x8017000b (ExtraFrameworkBuffers) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x8017000c (AltExpToAnchorExpAlignmentTransform) with type 0 (byte) defined in section org.quic.camera2.ipeicaconfigs
+0x80180000 (MFNRTotalNumFrames) with type 1 (int32) defined in section org.quic.camera2.mfnrconfigs
+0x80180001 (MFNRBlendFrameNum) with type 1 (int32) defined in section org.quic.camera2.mfnrconfigs
+0x80180002 (MultiframeRequestTimestamp) with type 3 (int64) defined in section org.quic.camera2.mfnrconfigs
+0x80190000 (MFSRTotalNumFrames) with type 1 (int32) defined in section org.quic.camera2.mfsrconfigs
+0x80190001 (MFSRBlendFrameNum) with type 1 (int32) defined in section org.quic.camera2.mfsrconfigs
+0x801a0000 (DebugDataAll) with type 0 (byte) defined in section org.quic.camera.debugdata
+0x801a0001 (DebugDataAEC) with type 0 (byte) defined in section org.quic.camera.debugdata
+0x801a0002 (DebugDataAWB) with type 0 (byte) defined in section org.quic.camera.debugdata
+0x801a0003 (DebugDataAF) with type 0 (byte) defined in section org.quic.camera.debugdata
+0x801a0004 (DebugDataAFD) with type 0 (byte) defined in section org.quic.camera.debugdata
+0x801b0000 (TuningDataDump) with type 0 (byte) defined in section org.quic.camera.tuningdata
+0x801c0000 (FocusValue) with type 2 (float) defined in section org.quic.camera.focusvalue
+0x801d0000 (stats) with type 0 (byte) defined in section org.quic.camera.bafstats
+0x801e0000 (stats) with type 0 (byte) defined in section org.quic.camera.offlineRSstats
+0x801e0001 (rsconfig) with type 0 (byte) defined in section org.quic.camera.offlineRSstats
+0x801f0000 (adrcData) with type 0 (byte) defined in section org.quic.camera.opeADRCInfoData
+0x80200000 (TuningMode) with type 0 (byte) defined in section org.quic.camera2.tuning.mode
+0x80210000 (Feature1Mode) with type 0 (byte) defined in section org.quic.camera2.tuning.feature
+0x80210001 (Feature2Mode) with type 0 (byte) defined in section org.quic.camera2.tuning.feature
+0x80220000 (OEMFDConfig) with type 0 (byte) defined in section org.quic.camera2.oemfdconfig
+0x80230000 (OEMFDResults) with type 0 (byte) defined in section org.quic.camera2.oemfdresults
+0x80240000 (Enable) with type 0 (byte) defined in section org.quic.camera2.objectTrackingConfig
+0x80240001 (CmdTrigger) with type 1 (int32) defined in section org.quic.camera2.objectTrackingConfig
+0x80240002 (RegisterROI) with type 1 (int32) defined in section org.quic.camera2.objectTrackingConfig
+0x80250000 (TrackerEnable) with type 0 (byte) defined in section org.quic.camera2.objectTrackingResults
+0x80250001 (TrackerStatus) with type 1 (int32) defined in section org.quic.camera2.objectTrackingResults
+0x80250002 (ResultROI) with type 1 (int32) defined in section org.quic.camera2.objectTrackingResults
+0x80250003 (TrackerScore) with type 1 (int32) defined in section org.quic.camera2.objectTrackingResults
+0x80260000 (RefCropSize) with type 0 (byte) defined in section org.quic.camera2.ref.cropsize
+0x80260001 (DisableZoomCrop) with type 1 (int32) defined in section org.quic.camera2.ref.cropsize
+0x80270000 (color_temperature) with type 1 (int32) defined in section org.codeaurora.qcamera3.manualWB
+0x80270001 (color_temperature_range) with type 1 (int32) defined in section org.codeaurora.qcamera3.manualWB
+0x80270002 (gains) with type 2 (float) defined in section org.codeaurora.qcamera3.manualWB
+0x80270003 (gains_range) with type 2 (float) defined in section org.codeaurora.qcamera3.manualWB
+0x80270004 (partial_mwb_mode) with type 1 (int32) defined in section org.codeaurora.qcamera3.manualWB
+0x80280000 (enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.temporal_denoise
+0x80280001 (process_type) with type 1 (int32) defined in section org.codeaurora.qcamera3.temporal_denoise
+0x80290000 (ResidualCrop) with type 0 (byte) defined in section org.quic.camera.ifecropinfo
+0x80290001 (AppliedCrop) with type 0 (byte) defined in section org.quic.camera.ifecropinfo
+0x80290002 (SensorIFEAppliedCrop) with type 0 (byte) defined in section org.quic.camera.ifecropinfo
+0x802a0000 (Submitted) with type 0 (byte) defined in section org.quic.camera.ifeinitpacket
+0x802b0000 (EISV3Enable) with type 0 (byte) defined in section org.quic.camera.eis3enable
+0x802c0000 (preview) with type 0 (byte) defined in section org.quic.camera.streamTypePresent
+0x802d0000 (Enabled) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0001 (RequestedMargin) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0002 (StabilizationMargins) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0003 (AdditionalCropOffset) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0004 (StabilizedOutputDims) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0005 (MinimalTotalMargins) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0006 (MotionIndication) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802d0007 (EISOISMode) with type 0 (byte) defined in section org.quic.camera.eisrealtime
+0x802e0000 (Enabled) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0001 (FrameDelay) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0002 (RequestedMargin) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0003 (StabilizationMargins) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0004 (AdditionalCropOffset) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0005 (StabilizedOutputDims) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0006 (MinimalTotalMargins) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0007 (DISMVStats) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0008 (ExtraHALBuffers) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802e0009 (MOFAlignment) with type 0 (byte) defined in section org.quic.camera.eislookahead
+0x802f0000 (timestamp) with type 0 (byte) defined in section org.quic.camera.qtimer
+0x802f0001 (startOfExposure) with type 0 (byte) defined in section org.quic.camera.qtimer
+0x80300000 (is_hdr_scene) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300001 (bsgc_available) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300002 (blink_detected) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300003 (blink_degree) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300004 (smile_degree) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300005 (smile_confidence) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300006 (gaze_angle) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300007 (gaze_direction) with type 1 (int32) defined in section org.codeaurora.qcamera3.stats
+0x80300008 (gaze_degree) with type 0 (byte) defined in section org.codeaurora.qcamera3.stats
+0x80300009 (contours) with type 1 (int32) defined in section org.codeaurora.qcamera3.stats
+0x8030000a (contour_results) with type 1 (int32) defined in section org.codeaurora.qcamera3.stats
+0x80310000 (is_qcfa_sensor) with type 0 (byte) defined in section org.codeaurora.qcamera3.quadra_cfa
+0x80310001 (qcfa_dimension) with type 1 (int32) defined in section org.codeaurora.qcamera3.quadra_cfa
+0x80320000 (enable) with type 1 (int32) defined in section org.quic.camera.resource
+0x80320001 (res_type) with type 1 (int32) defined in section org.quic.camera.resource
+0x80330000 (video_hdr_modes) with type 1 (int32) defined in section org.codeaurora.qcamera3.available_video_hdr_modes
+0x80340000 (HDRModes) with type 1 (int32) defined in section org.codeaurora.qcamera3.supportedHDRmodes
+0x80350000 (preview) with type 0 (byte) defined in section org.quic.camera.streamDimension
+0x80350001 (video) with type 0 (byte) defined in section org.quic.camera.streamDimension
+0x80350002 (snapshot) with type 0 (byte) defined in section org.quic.camera.streamDimension
+0x80350003 (depth) with type 0 (byte) defined in section org.quic.camera.streamDimension
+0x80360000 (SensorModeTable) with type 1 (int32) defined in section org.quic.camera2.sensormode.info
+0x80370000 (duration) with type 1 (int32) defined in section org.quic.camera2.verticalOffset
+0x80380000 (CustomHFRFpsTable) with type 1 (int32) defined in section org.quic.camera2.customhfrfps.info
+0x80390000 (StreamBasedFPSTable) with type 1 (int32) defined in section org.quic.camera2.streamBasedFPS.info
+0x80390001 (PreviewFPS) with type 1 (int32) defined in section org.quic.camera2.streamBasedFPS.info
+0x80390002 (VideoFPS) with type 1 (int32) defined in section org.quic.camera2.streamBasedFPS.info
+0x803a0000 (VideoConfigurationsTable) with type 1 (int32) defined in section org.quic.camera2.VideoConfigurations.info
+0x803a0001 (VideoConfigurationsTableSize) with type 1 (int32) defined in section org.quic.camera2.VideoConfigurations.info
+0x803b0000 (GammaInfo) with type 0 (byte) defined in section org.quic.camera.gammainfo
+0x803c0000 (shortgammainfo) with type 0 (byte) defined in section org.quic.camera.shortgammainfo
+0x803d0000 (IPEGammaPreOutput) with type 0 (byte) defined in section org.quic.camera.ipegammapreoutput
+0x803e0000 (IFEGTMInfo) with type 0 (byte) defined in section org.quic.camera.ifegtminfo
+0x803f0000 (BPSGTMInfo) with type 0 (byte) defined in section org.quic.camera.bpsgtminfo
+0x80400000 (IFENRMConfigs) with type 0 (byte) defined in section org.quic.camera.ifenrmconfigs
+0x80410000 (BPSNRMConfigs) with type 0 (byte) defined in section org.quic.camera.bpsnrmconfigs
+0x80420000 (IntermediateDimension) with type 0 (byte) defined in section org.quic.camera.intermediateDimension
+0x80430000 (endOfStream) with type 0 (byte) defined in section org.quic.camera.recording
+0x80430001 (endOfStreamRequestId) with type 0 (byte) defined in section org.quic.camera.recording
+0x80430002 (requestHasVideoBuffer) with type 0 (byte) defined in section org.quic.camera.recording
+0x80440000 (disableFPSLimits) with type 0 (byte) defined in section org.quic.camera.manualExposure
+0x80440001 (overrideSensorFrameDuration) with type 3 (int64) defined in section org.quic.camera.manualExposure
+0x80450000 (EarlyPCRenable) with type 0 (byte) defined in section org.quic.camera.EarlyPCRenable
+0x80460000 (burstfps) with type 0 (byte) defined in section org.quic.camera.BurstFPS
+0x80460001 (isBurstShotSupported) with type 0 (byte) defined in section org.quic.camera.BurstFPS
+0x80460002 (MaxBurstShotFPS) with type 2 (float) defined in section org.quic.camera.BurstFPS
+0x80470000 (MaxPreviewSize) with type 1 (int32) defined in section org.quic.camera.MaxPreviewSize
+0x80480000 (ScreenGrab) with type 0 (byte) defined in section org.quic.camera.ScreenGrab
+0x80490000 (isLiveshotSizeSameAsVideoSize) with type 0 (byte) defined in section org.quic.camera.LiveshotSize
+0x804a0000 (isFDRenderingInCameraUISupported) with type 0 (byte) defined in section org.quic.camera.deviceCapabilities
+0x804a0001 (deviceMemoryType) with type 0 (byte) defined in section org.quic.camera.deviceCapabilities
+0x804b0000 (isFDRenderingInVideoUISupported) with type 0 (byte) defined in section org.quic.camera.FDRendering
+0x804c0000 (isHWMFHDRSupported) with type 0 (byte) defined in section org.quic.camera.HWMFHDRSupported
+0x804d0000 (CustomNoiseReduction) with type 0 (byte) defined in section org.quic.camera.CustomNoiseReduction
+0x804e0000 (isFastShutterModeSupported) with type 0 (byte) defined in section org.quic.camera.SensorModeFS
+0x804e0001 (SensorModeFS) with type 0 (byte) defined in section org.quic.camera.SensorModeFS
+0x804f0000 (IFEMaxLineWidth) with type 1 (int32) defined in section org.quic.camera.HWResourceInfo
+0x804f0001 (numIFEsforGivenTarget) with type 1 (int32) defined in section org.quic.camera.HWResourceInfo
+0x804f0002 (maxIFEsRequired) with type 1 (int32) defined in section org.quic.camera.HWResourceInfo
+0x80500000 (AECDataPublisherPresent) with type 0 (byte) defined in section org.quic.camera.AECDataPublisherPresent
+0x80510000 (AECData) with type 0 (byte) defined in section org.quic.camera.AECData
+0x80510001 (sensor_register_control) with type 1 (int32) defined in section org.quic.camera.AECData
+0x80520000 (OEMEXIFAppData1) with type 0 (byte) defined in section org.quic.camera.oemexifappdata
+0x80530000 (isDepthFocus) with type 0 (byte) defined in section org.quic.camera.isDepthFocus
+0x80540000 (logical_camera_type) with type 0 (byte) defined in section org.codeaurora.qcamera3.logicalCameraType
+0x80550000 (IPEICACapabilities) with type 0 (byte) defined in section org.codeaurora.qcamera3.platformCapabilities
+0x80550001 (ExtendedMaxZoom) with type 2 (float) defined in section org.codeaurora.qcamera3.platformCapabilities
+0x80560000 (LCRRawformat) with type 0 (byte) defined in section org.quic.camera.LCRRawformat
+0x80570000 (isValid) with type 0 (byte) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570001 (sensitivityCorrectionFactor) with type 2 (float) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570002 (kneeCount) with type 1 (int32) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570003 (gainKneeEntries) with type 2 (float) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570004 (expTimeKneeEntries) with type 3 (int64) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570005 (incrementPriorityKneeEntries) with type 1 (int32) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570006 (expIndexKneeEntries) with type 2 (float) defined in section org.codeaurora.qcamera3.exposuretable
+0x80570007 (thresAntiBandingMinExpTimePct) with type 2 (float) defined in section org.codeaurora.qcamera3.exposuretable
+0x80580000 (meteringTable) with type 2 (float) defined in section org.codeaurora.qcamera3.meteringtable
+0x80580001 (meteringTableSize) with type 1 (int32) defined in section org.codeaurora.qcamera3.meteringtable
+0x80590000 (disable) with type 0 (byte) defined in section org.codeaurora.qcamera3.adrc
+0x805a0000 (availableStreamMap) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0001 (overrideResourceCostValidation) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0002 (enableMFNR) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0003 (EnableSHDR) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0004 (EnableMFHDR) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0005 (numPCRsBeforeStreamOn) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0006 (EnableMCXMasterCb) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0007 (McxYuvCallbackInfo) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0008 (McxRawCallbackInfo) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0009 (HDRVideoMode) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000a (dynamicFPSConfig) with type 2 (float) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000b (RawCbSourceType) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000c (ExtendedMaxZoom) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000d (enableMCTFwithReferenceFrame) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000e (enableQLL) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a000f (enableShadingCorrection) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0010 (enableSWPDPC) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0011 (contour_version) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0012 (inSensorSHDRMode) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0013 (enableHVXSHDRMode) with type 0 (byte) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805a0014 (enablePerReqSync) with type 1 (int32) defined in section org.codeaurora.qcamera3.sessionParameters
+0x805b0000 (ltmDynamicContrastStrength) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805b0001 (ltmDarkBoostStrength) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805b0002 (ltmBrightSupressStrength) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805b0003 (ltmDynamicContrastStrengthRange) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805b0004 (ltmDarkBoostStrengthRange) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805b0005 (ltmBrightSupressStrengthRange) with type 2 (float) defined in section org.quic.camera.ltmDynamicContrast
+0x805c0000 (csidbinninginfo) with type 0 (byte) defined in section org.quic.camera.ifecsidconfig
+0x805d0000 (CVPMetaData) with type 0 (byte) defined in section org.quic.camera.cvpMetaData
+0x805d0001 (CVPDownScaleRatio) with type 2 (float) defined in section org.quic.camera.cvpMetaData
+0x805e0000 (StreamCropInfo) with type 0 (byte) defined in section com.qti.camera.streamCropInfo
+0x805e0001 (RequestCropInfo) with type 0 (byte) defined in section com.qti.camera.streamCropInfo
+0x805e0002 (AllCropInfo) with type 0 (byte) defined in section com.qti.camera.streamCropInfo
+0x805e0003 (EnableAllCropInfo) with type 1 (int32) defined in section com.qti.camera.streamCropInfo
+0x805e0004 (EnableStreamCrop) with type 1 (int32) defined in section com.qti.camera.streamCropInfo
+0x805f0000 (DisableOfflineLSC) with type 0 (byte) defined in section com.qti.camera.offlineLSC
+0x80600000 (StreamMap) with type 0 (byte) defined in section com.qti.camera.streamMapMeta
+0x80610000 (isBurstShot) with type 0 (byte) defined in section org.quic.camera.burstshot
+0x80620000 (GeoLibStillFrameConfigPrefilter) with type 0 (byte) defined in section org.quic.camera.geoLibStillFrameConfig
+0x80620001 (GeoLibStillFrameConfigBlending) with type 0 (byte) defined in section org.quic.camera.geoLibStillFrameConfig
+0x80620002 (GeoLibStillFrameConfigPostFiler) with type 0 (byte) defined in section org.quic.camera.geoLibStillFrameConfig
+0x80630000 (StillOutputDimension) with type 0 (byte) defined in section org.quic.camera.snapshotOutputDimension
+0x80630001 (DisplayOutputDimension) with type 0 (byte) defined in section org.quic.camera.snapshotOutputDimension
+0x80640000 (smile_enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.facial_attr
+0x80640001 (gaze_enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.facial_attr
+0x80640002 (blink_enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.facial_attr
+0x80640003 (contour_enable) with type 0 (byte) defined in section org.codeaurora.qcamera3.facial_attr
+0x80650000 (ScratchBufferData) with type 0 (byte) defined in section org.quic.camera.scratchbufferdata
+0x80660000 (numIFEsUsed) with type 1 (int32) defined in section org.quic.camera.ISPConfigData
+0x80670000 (OverrideIPEScaleProfile) with type 0 (byte) defined in section org.quic.camera.overrideIPEScaleProfile
+0x80680000 (ADRCData) with type 0 (byte) defined in section org.quic.camera.IPEADRCInfo
+0x80690000 (isValidDarkBoostOffset) with type 0 (byte) defined in section org.codeaurora.qcamera3.tmcusercontrol
+0x80690001 (darkBoostOffset) with type 2 (float) defined in section org.codeaurora.qcamera3.tmcusercontrol
+0x80690002 (isValidFourthToneAnchor) with type 0 (byte) defined in section org.codeaurora.qcamera3.tmcusercontrol
+0x80690003 (fourthToneAnchor) with type 2 (float) defined in section org.codeaurora.qcamera3.tmcusercontrol
+0x806a0000 (OverrideGPURotationUsecase) with type 0 (byte) defined in section org.quic.camera.overrideGPURotationUsecase
+0x806b0000 (SWMCTFEnable) with type 0 (byte) defined in section org.quic.camera.swcapabilities
+0x806b0001 (MFNRType) with type 1 (int32) defined in section org.quic.camera.swcapabilities
+0x806b0002 (SWMCTFType) with type 0 (byte) defined in section org.quic.camera.swcapabilities
+0x806b0003 (isQLLSupported) with type 0 (byte) defined in section org.quic.camera.swcapabilities
+0x806c0000 (HDRFeatureMode) with type 1 (int32) defined in section org.quic.camera.hdrfeaturemode
+0x806c0001 (NumberOfSplits) with type 1 (int32) defined in section org.quic.camera.hdrfeaturemode
+0x806c0002 (NumberOfExpFrames) with type 1 (int32) defined in section org.quic.camera.hdrfeaturemode
+0x806d0000 (propertyID) with type 1 (int32) defined in section org.codeaurora.qcamera3.tintless
+0x806d0001 (stats) with type 0 (byte) defined in section org.codeaurora.qcamera3.tintless
+0x806e0000 (GeoLibEnableVSR) with type 0 (byte) defined in section org.quic.camera.enableVSR
+0x806f0000 (propertyID) with type 1 (int32) defined in section org.codeaurora.qcamera3.bhist
+0x806f0001 (stats) with type 0 (byte) defined in section org.codeaurora.qcamera3.bhist
+0x80700000 (GeoLibInitMetadataVideo) with type 0 (byte) defined in section org.quic.camera.geoLibInit
+0x80700001 (GeoLibInitMetadataDisplay) with type 0 (byte) defined in section org.quic.camera.geoLibInit
+0x80710000 (propertyID) with type 1 (int32) defined in section org.codeaurora.qcamera3.awbbg
+0x80710001 (stats) with type 0 (byte) defined in section org.codeaurora.qcamera3.awbbg
+0x80720000 (propertyID) with type 1 (int32) defined in section org.codeaurora.qcamera3.hdrbhist
+0x80720001 (stats) with type 0 (byte) defined in section org.codeaurora.qcamera3.hdrbhist
+0x80730000 (propertyID) with type 1 (int32) defined in section org.codeaurora.qcamera3.hdrbe
+0x80730001 (stats) with type 0 (byte) defined in section org.codeaurora.qcamera3.hdrbe
+0x80740000 (statsNNSaliencyWidth) with type 0 (byte) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80740001 (statsNNSaliencyHeight) with type 0 (byte) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80740002 (statsNNSaliencyMapData) with type 0 (byte) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80740003 (statsNNSaliencyNumROI) with type 0 (byte) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80740004 (statsNNSaliencyROIData) with type 1 (int32) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80740005 (statsNNSaliencyROIWeight) with type 1 (int32) defined in section org.quic.camera2.statsNNSaliNetResults
+0x80750000 (Enable) with type 0 (byte) defined in section org.quic.camera2.statsNNControl
+0x80760000 (InSensorZoomState) with type 1 (int32) defined in section org.quic.camera.inSensorZoom
+0x80760001 (SensorSwitched) with type 0 (byte) defined in section org.quic.camera.inSensorZoom
+0x80770000 (SkipGPUprocessingbasedonFD) with type 0 (byte) defined in section org.quic.camera.skipgpuprocessingbasedonfd
+0x80780000 (HEICEnabled) with type 0 (byte) defined in section org.quic.camera.HEICSupport
+0x80790000 (ADRCParams) with type 0 (byte) defined in section org.quic.camera.ADRCParam
+0x807a0000 (GeoLibIfeFrameCfgMetadataPerPort) with type 0 (byte) defined in section org.quic.camera.geoLibFrameConfig
+0x807b0000 (QCFASnapshot) with type 0 (byte) defined in section org.quic.camera.QCFASnapshot
+0x807c0000 (CDSSnapshot) with type 0 (byte) defined in section org.quic.camera.CDSSnapshot
+0x807d0000 (maxLivePendingRequests) with type 0 (byte) defined in section com.qti.chi.maxlivependingrequests
+0x807e0000 (isReprocess) with type 1 (int32) defined in section org.quic.camera.isReprocess
+0x807f0000 (FOVCMargin) with type 2 (float) defined in section org.quic.camera.FOVCMetaData
+0x80800000 (TfiInformation) with type 0 (byte) defined in section org.quic.camera.tfiInformation
+0x80810000 (TfiInformationAggregated) with type 0 (byte) defined in section org.quic.camera.aggregatedTfiInformation
+0x80820000 (ForceFullFOV) with type 0 (byte) defined in section org.quic.camera.forceFullFOV
+0x80830000 (isQLLEnabled) with type 1 (int32) defined in section org.quic.camera.qll
+0x80840000 (isSWMFEnabled) with type 0 (byte) defined in section org.quic.camera.SWMFandAIDenoiser
+0x80840001 (isAIDEEnabled) with type 0 (byte) defined in section org.quic.camera.SWMFandAIDenoiser
+0x80840002 (SWMFandAIDETuningParams) with type 0 (byte) defined in section org.quic.camera.SWMFandAIDenoiser
+0x80850000 (HDROfflinePipeline) with type 1 (int32) defined in section org.quic.camera.hdrofflinepipeline
+0x80860000 (isAIDESupported) with type 0 (byte) defined in section org.quic.camera.AIDESupported
+0x80870000 (PipelineSyncEnabled) with type 1 (int32) defined in section org.quic.camera.pipelineControl
+0x80870001 (isDisableSinkNoBuffer) with type 0 (byte) defined in section org.quic.camera.pipelineControl
+0x80880000 (exposure_metering_mode) with type 1 (int32) defined in section org.codeaurora.qcamera3.exposure_metering
+0x80880001 (available_modes) with type 1 (int32) defined in section org.codeaurora.qcamera3.exposure_metering
+0x80890000 (mode_index) with type 1 (int32) defined in section com.qti.sensorbps
+0x80890001 (gain) with type 2 (float) defined in section com.qti.sensorbps
+0x808a0000 (reprocess_flags) with type 0 (byte) defined in section org.codeaurora.qcamera3.hal_private_data
+0x808a0001 (reprocess_data_blob) with type 0 (byte) defined in section org.codeaurora.qcamera3.hal_private_data
+0x808a0002 (exif_debug_data_blob) with type 0 (byte) defined in section org.codeaurora.qcamera3.hal_private_data
+0x808a0003 (debug_image_dump) with type 0 (byte) defined in section org.codeaurora.qcamera3.hal_private_data
+0x808a0004 (debug_image_dump_mask) with type 1 (int32) defined in section org.codeaurora.qcamera3.hal_private_data
+0x808b0000 (is_flash_snapshot) with type 1 (int32) defined in section com.qti.stats_control
+0x808b0001 (is_lls_needed) with type 1 (int32) defined in section com.qti.stats_control
+0x808c0000 (seamless_insensor_state) with type 1 (int32) defined in section com.qti.insensor_control
+0x808c0001 (sensor_switch_framenumber) with type 1 (int32) defined in section com.qti.insensor_control
+0x808d0000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.uniplugin_capture
+0x808d0001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.uniplugin_capture
+0x808d0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.uniplugin_capture
+0x808d0003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.uniplugin_capture
+0x808d0004 (NodeBypass) with type 0 (byte) defined in section com.samsung.node.uniplugin_capture
+0x808e0000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.memcpy
+0x808e0001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.memcpy
+0x808e0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.memcpy
+0x808e0003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.memcpy
+0x808f0000 (AlgoComplete) with type 0 (byte) defined in section com.qti.node.eisv2
+0x80900000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.dummyrtb
+0x80900001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.dummyrtb
+0x80900002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.dummyrtb
+0x80900003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.dummyrtb
+0x80910000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.gpu
+0x80910001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.gpu
+0x80910002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.gpu
+0x80910003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.gpu
+0x80910004 (BypassCameraId) with type 1 (int32) defined in section com.qti.node.gpu
+0x80920000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.memcpy
+0x80920001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.memcpy
+0x80920002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.memcpy
+0x80920003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.memcpy
+0x80930000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.fcv
+0x80930001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.fcv
+0x80930002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.fcv
+0x80930003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.fcv
+0x80930004 (BypassCameraId) with type 1 (int32) defined in section com.qti.node.fcv
+0x80940000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.dummystich
+0x80940001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.dummystich
+0x80940002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.dummystich
+0x80940003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.dummystich
+0x80950000 (FrameStatus) with type 1 (int32) defined in section com.samsung.node.uniplugin_vdis
+0x80950001 (FramePreviousTimeStamp) with type 3 (int64) defined in section com.samsung.node.uniplugin_vdis
+0x80950002 (FrameOisGain) with type 1 (int32) defined in section com.samsung.node.uniplugin_vdis
+0x80950003 (FrameMotionState) with type 1 (int32) defined in section com.samsung.node.uniplugin_vdis
+0x80950004 (FrameCropInfo) with type 0 (byte) defined in section com.samsung.node.uniplugin_vdis
+0x80950005 (FramePreviewStatus) with type 1 (int32) defined in section com.samsung.node.uniplugin_vdis
+0x80950006 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.uniplugin_vdis
+0x80960000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.realtimebokeh
+0x80960001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.realtimebokeh
+0x80960002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.realtimebokeh
+0x80960003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.realtimebokeh
+0x80970000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.uniplugin_record
+0x80970001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.uniplugin_record
+0x80970002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.uniplugin_record
+0x80970003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.uniplugin_record
+0x80970004 (NodeBypass) with type 0 (byte) defined in section com.samsung.node.uniplugin_record
+0x80980000 (PointCloudCount) with type 3 (int64) defined in section com.qti.node.depth
+0x80990000 (RegisterComplete) with type 0 (byte) defined in section com.qti.node.swmctf
+0x80990001 (ProcessComplete) with type 0 (byte) defined in section com.qti.node.swmctf
+0x80990002 (MaintainSequence) with type 0 (byte) defined in section com.qti.node.swmctf
+0x80990003 (ExtraHALBuffers) with type 0 (byte) defined in section com.qti.node.swmctf
+0x809a0000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.dummysat
+0x809a0001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.dummysat
+0x809a0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.dummysat
+0x809a0003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.dummysat
+0x809b0000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.capture_bokeh
+0x809b0001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.capture_bokeh
+0x809b0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.capture_bokeh
+0x809b0003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.capture_bokeh
+0x809c0000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.capture_fusion
+0x809c0001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.capture_fusion
+0x809c0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.capture_fusion
+0x809c0003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.capture_fusion
+0x809d0000 (SupportedFeature) with type 1 (int32) defined in section com.samsung.node.uniplugin_preview
+0x809d0001 (CurrentMode) with type 0 (byte) defined in section com.samsung.node.uniplugin_preview
+0x809d0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.samsung.node.uniplugin_preview
+0x809d0003 (FrameDimension) with type 1 (int32) defined in section com.samsung.node.uniplugin_preview
+0x809d0004 (NodeBypass) with type 0 (byte) defined in section com.samsung.node.uniplugin_preview
+0x809e0000 (SupportedFeature) with type 1 (int32) defined in section com.qti.node.swpreprocess
+0x809e0001 (CurrentMode) with type 0 (byte) defined in section com.qti.node.swpreprocess
+0x809e0002 (ProcessedFrameNumber) with type 3 (int64) defined in section com.qti.node.swpreprocess
+0x809e0003 (FrameDimension) with type 1 (int32) defined in section com.qti.node.swpreprocess
+0x809f0000 (SS_AWB_IQTRIGGER) with type 2 (float) defined in section com.ss.stats.awb
+0x809f0001 (SS_AWB_AWBGAINS) with type 2 (float) defined in section com.ss.stats.awb
+0x809f0002 (SS_AWB_CCM) with type 2 (float) defined in section com.ss.stats.awb
+0x80a00000 (VendorTag1) with type 4 (double) defined in section com.qtistatic.stats.aec
+0x80a00001 (VendorTag2) with type 1 (int32) defined in section com.qtistatic.stats.aec
+0x80a10000 (PDLibTag1) with type 4 (double) defined in section com.qtistatic.stats.pdlib
+0x80a10001 (PDLibTag2) with type 1 (int32) defined in section com.qtistatic.stats.pdlib
+0x80a20000 (PDLibTag1) with type 4 (double) defined in section com.sonystatic.stats.pdlib
+0x80a20001 (PDLibTag2) with type 1 (int32) defined in section com.sonystatic.stats.pdlib
+0x80a30000 (horiCountTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30001 (vertCountTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30002 (widthRegionTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30003 (heightRegionTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30004 (horiOffsetTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30005 (vertOffsetTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30006 (ConfidenceMapTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30007 (DistanceMapTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30008 (AFSelectionMapTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a30009 (DefocusMapTag) with type 1 (int32) defined in section com.qti.stats.af
+0x80a40000 (SS_AF_IQTRIGGER) with type 2 (float) defined in section com.ss.stats.af
+0x80a40001 (SS_AF_PDCORRCONFIG) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40002 (SS_AF_ROI) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40003 (SS_AF_POS_MIN) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40004 (SS_AF_POS_MAX) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40005 (SS_AF_POS_CUR) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40006 (SS_AF_OBJECT_DISTANCE) with type 2 (float) defined in section com.ss.stats.af
+0x80a40007 (SS_AF_MODE) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40008 (SS_AF_STATE) with type 1 (int32) defined in section com.ss.stats.af
+0x80a40009 (SS_AF_DEFOCUS) with type 1 (int32) defined in section com.ss.stats.af
+0x80a4000a (SS_AF_DEFCNFD) with type 1 (int32) defined in section com.ss.stats.af
+0x80a50000 (AWBAlgoTag1) with type 4 (double) defined in section com.qtistatic.stats.awb
+0x80a50001 (AWBAlgoTag2) with type 1 (int32) defined in section com.qtistatic.stats.awb
+0x80a60000 (AWBGains) with type 2 (float) defined in section com.qti.stats.awbwrapper
+0x80a60001 (AWBCCT) with type 1 (int32) defined in section com.qti.stats.awbwrapper
+0x80a70000 (SS_AEC_IQTRIGGER) with type 2 (float) defined in section com.ss.stats.aec
+0x80a70001 (SS_AEC_APERTURETEST) with type 1 (int32) defined in section com.ss.stats.aec
+0x80a70002 (SS_AEC_APEX) with type 2 (float) defined in section com.ss.stats.aec
+0x80a70003 (SS_AEC_EXPOSURE) with type 2 (float) defined in section com.ss.stats.aec
+0x80a70004 (SS_AEC_LIGHTCONDITION) with type 1 (int32) defined in section com.ss.stats.aec
+0x80a70005 (SS_AEC_APERTURECONTROL) with type 0 (byte) defined in section com.ss.stats.aec
+0x80a70006 (SS_AEC_DUAL_LUX_INDEX) with type 2 (float) defined in section com.ss.stats.aec
+0x80a70007 (SS_AEC_DUAL_FUSION_NEEDED) with type 1 (int32) defined in section com.ss.stats.aec
+0x80a70008 (SS_AEC_DEBUG_INFO) with type 1 (int32) defined in section com.ss.stats.aec
+0x80a70009 (SS_AEC_PREV_LUX_INDEX) with type 2 (float) defined in section com.ss.stats.aec
+0x80a7000a (SS_AEC_REMOSAIC_TRIGGER) with type 0 (byte) defined in section com.ss.stats.aec
+0x80a7000b (SS_AEC_FRONT_LCD_TRIGGER) with type 1 (int32) defined in section com.ss.stats.aec
+0x80a7000c (SS_AEC_REMOSAIC_CROPZOOM) with type 0 (byte) defined in section com.ss.stats.aec
+0x80a80000 (PDLibTag1) with type 4 (double) defined in section com.ss.stats.pdlib
+0x80a80001 (PDLibTag2) with type 1 (int32) defined in section com.ss.stats.pdlib
+0x80a90000 (AFAlgoTag1) with type 4 (double) defined in section com.qtistatic.stats.af
+0x80a90001 (AFAlgoTag2) with type 1 (int32) defined in section com.qtistatic.stats.af
+0x80aa0000 (use_saturation) with type 1 (int32) defined in section org.codeaurora.qcamera3.saturation
+0x80aa0001 (range) with type 1 (int32) defined in section org.codeaurora.qcamera3.saturation
+0x80ab0000 (override_tag1) with type 1 (int32) defined in section com.qti.chi.override
+0x80ab0001 (override_tag2) with type 0 (byte) defined in section com.qti.chi.override
+0x80ab0002 (override_tag3) with type 3 (int64) defined in section com.qti.chi.override
+0x80ab0003 (override_tag4) with type 3 (int64) defined in section com.qti.chi.override
+0x80ac0000 (sensorsyncmodeconfig) with type 0 (byte) defined in section com.qti.chi.multicamerasensorconfig
+0x80ad0000 (InputMetadataOpticalZoom) with type 0 (byte) defined in section com.qti.chi.multicamerainputmetadata
+0x80ad0001 (InputMetadataBokeh) with type 0 (byte) defined in section com.qti.chi.multicamerainputmetadata
+0x80ad0002 (InputMetadataForSwitchController) with type 0 (byte) defined in section com.qti.chi.multicamerainputmetadata
+0x80ae0000 (OutputMetadataOpticalZoom) with type 0 (byte) defined in section com.qti.chi.multicameraoutputmetadata
+0x80ae0001 (OutputMetadataBokeh) with type 0 (byte) defined in section com.qti.chi.multicameraoutputmetadata
+0x80af0000 (MultiCameraIds) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0001 (MasterCamera) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0002 (LowPowerMode) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0003 (SyncMode) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0004 (FPSMatch) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0005 (ActiveCameraMask) with type 1 (int32) defined in section com.qti.chi.multicamerainfo
+0x80af0006 (ActiveCameraInfo) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80af0007 (IsMultiCameraUsecase) with type 0 (byte) defined in section com.qti.chi.multicamerainfo
+0x80b00000 (NumPhysicalCameras) with type 0 (byte) defined in section com.qti.chi.logicalcamerainfo
+0x80b00001 (OutputMetadataStreamMask) with type 3 (int64) defined in section com.qti.chi.logicalcamerainfo
+0x80b10000 (crop_regions) with type 0 (byte) defined in section com.qti.cropregions
+0x80b10001 (ChiNodeResidualCrop) with type 0 (byte) defined in section com.qti.cropregions
+0x80b20000 (SWMFNRBlendConfidence) with type 2 (float) defined in section com.qti.camera.swmfnrBlendConfidence
+0x80b20001 (SWMFNRBlendedFrames) with type 1 (int32) defined in section com.qti.camera.swmfnrBlendConfidence
+0x80b20002 (SWMFNRAdjustmentFactor) with type 2 (float) defined in section com.qti.camera.swmfnrBlendConfidence
+0x80b30000 (MaintainSequence) with type 0 (byte) defined in section org.quic.camera.swfusionInfo
+0x80b40000 (ScratchBufferData) with type 0 (byte) defined in section org.quic.camera.scratchbufferdata
+0x80b50000 (SWBEStatsConfig) with type 0 (byte) defined in section org.quic.camera.swbestatsdata
+0x80b50001 (SWBEStatsGenData) with type 0 (byte) defined in section org.quic.camera.swbestatsdata
+0x80b60000 (AecLux) with type 2 (float) defined in section com.qti.chi.statsaec
+0x80b70000 (skipFrame) with type 1 (int32) defined in section com.qti.chi.statsSkip
+0x80b80000 (skipCVPDriver) with type 1 (int32) defined in section com.qti.chi.cvpSkip
+0x80b90000 (MetadataOwner) with type 0 (byte) defined in section com.qti.chi.metadataOwnerInfo
+0x80ba0000 (Feature2RequestInfo) with type 0 (byte) defined in section com.qti.chi.feature2RequestInfo
+0x80ba0001 (Feature2MccResult) with type 0 (byte) defined in section com.qti.chi.feature2RequestInfo
+0x80bb0000 (PhysicalCameraConfigs) with type 0 (byte) defined in section com.qti.chi.cameraconfiguration
+0x80bb0001 (PhysicalCameraInputConfig) with type 0 (byte) defined in section com.qti.chi.cameraconfiguration
+0x80bb0002 (PhysicalDifferentDimensionMap) with type 0 (byte) defined in section com.qti.chi.cameraconfiguration
+0x80bc0000 (CaptureStart) with type 1 (int32) defined in section com.qti.chi.superslowmotionfrc
+0x80bc0001 (CaptureComplete) with type 1 (int32) defined in section com.qti.chi.superslowmotionfrc
+0x80bc0002 (ProcessingComplete) with type 1 (int32) defined in section com.qti.chi.superslowmotionfrc
+0x80bc0003 (InterpolationFactor) with type 1 (int32) defined in section com.qti.chi.superslowmotionfrc
+0x80bd0000 (cameraRunningOnBPS) with type 0 (byte) defined in section com.qti.chi.bpsrealtimecam
+0x80be0000 (ZSLTimeRange) with type 3 (int64) defined in section com.qti.chi.ZSLSettings
+0x80be0001 (lastZSLframe) with type 1 (int32) defined in section com.qti.chi.ZSLSettings
+0x80bf0000 (enable) with type 1 (int32) defined in section com.qti.chi.livePreview
+0x80c00000 (snapshotframeexposuretype) with type 1 (int32) defined in section com.qti.chi.snapshotframeexposuretype
+0x80c10000 (DebugDumpConfig) with type 0 (byte) defined in section org.quic.camera.debugDumpConfig
+0x80c20000 (MetaBufferDelay) with type 1 (int32) defined in section com.qti.chi.offlinepipelineinfo
+0x80c30000 (PixelShift) with type 0 (byte) defined in section com.qti.chi.pixelshift
+0x80c40000 (AnchorFrame) with type 1 (int32) defined in section org.quic.camera.AnchorSync
+0x80c50000 (MultiframeBurstLimit) with type 0 (byte) defined in section org.quic.camera.MultiFrame
+0x80c50001 (MultiframeBurstEnable) with type 0 (byte) defined in section org.quic.camera.MultiFrame
+0x80c60000 (InduceSleep) with type 1 (int32) defined in section org.quic.camera.induceSleepInChiNode
+0x80c70000 (IdealRaw) with type 0 (byte) defined in section com.qti.chi.rawcbinfo
+0x80c70001 (RawSize) with type 0 (byte) defined in section com.qti.chi.rawcbinfo
+0x80c80000 (QLLConfiguration) with type 0 (byte) defined in section com.qti.chi.qllControl
+0x80c90000 (liveHdrLevelRange) with type 1 (int32) defined in section samsung.android.control
+0x80c90001 (liveHdrLevel) with type 1 (int32) defined in section samsung.android.control
+0x80c90002 (liveHdrAvailableModes) with type 1 (int32) defined in section samsung.android.control
+0x80c90003 (liveHdrMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90004 (liveHdrState) with type 1 (int32) defined in section samsung.android.control
+0x80c90005 (aeAvailableModes) with type 0 (byte) defined in section samsung.android.control
+0x80c90006 (meteringAvailableMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90007 (meteringMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90008 (touchAeState) with type 1 (int32) defined in section samsung.android.control
+0x80c90009 (pafAvailableMode) with type 0 (byte) defined in section samsung.android.control
+0x80c9000a (pafMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9000b (lightConditionEnableMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9000c (lightCondition) with type 1 (int32) defined in section samsung.android.control
+0x80c9000d (shootingMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9000e (evCompensationValue) with type 1 (int32) defined in section samsung.android.control
+0x80c9000f (captureHint) with type 1 (int32) defined in section samsung.android.control
+0x80c90010 (colorTemperature) with type 1 (int32) defined in section samsung.android.control
+0x80c90011 (colorTemperatureRange) with type 1 (int32) defined in section samsung.android.control
+0x80c90012 (awbAvailableModes) with type 1 (int32) defined in section samsung.android.control
+0x80c90013 (availableBurstShotFps) with type 1 (int32) defined in section samsung.android.control
+0x80c90014 (burstShotFps) with type 1 (int32) defined in section samsung.android.control
+0x80c90015 (dofSingleData) with type 1 (int32) defined in section samsung.android.control
+0x80c90016 (dofMultiInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c90017 (dofMultiData) with type 1 (int32) defined in section samsung.android.control
+0x80c90018 (wbLevelRange) with type 1 (int32) defined in section samsung.android.control
+0x80c90019 (wbLevel) with type 1 (int32) defined in section samsung.android.control
+0x80c9001a (multiAfAvailableModes) with type 0 (byte) defined in section samsung.android.control
+0x80c9001b (multiAfMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9001c (adaptiveLensMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9001d (adaptiveLensCondition) with type 1 (int32) defined in section samsung.android.control
+0x80c9001e (adaptiveLensModeState) with type 1 (int32) defined in section samsung.android.control
+0x80c9001f (multiviewCropRoi) with type 1 (int32) defined in section samsung.android.control
+0x80c90020 (multiviewSpinEffect) with type 1 (int32) defined in section samsung.android.control
+0x80c90021 (multiviewTransitionEffect) with type 1 (int32) defined in section samsung.android.control
+0x80c90022 (objectTrackingState) with type 1 (int32) defined in section samsung.android.control
+0x80c90023 (afAvailableModes) with type 0 (byte) defined in section samsung.android.control
+0x80c90024 (availableEffects) with type 0 (byte) defined in section samsung.android.control
+0x80c90025 (transientAction) with type 1 (int32) defined in section samsung.android.control
+0x80c90026 (zoomJumpTargetRatio) with type 2 (float) defined in section samsung.android.control
+0x80c90027 (beautySceneIndex) with type 1 (int32) defined in section samsung.android.control
+0x80c90028 (lensDirtyDetect) with type 0 (byte) defined in section samsung.android.control
+0x80c90029 (shutterNotification) with type 0 (byte) defined in section samsung.android.control
+0x80c9002a (availableFeatures) with type 1 (int32) defined in section samsung.android.control
+0x80c9002b (brightnessValue) with type 1 (int32) defined in section samsung.android.control
+0x80c9002c (recordingMotionSpeedMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9002d (requestBuildNumber) with type 3 (int64) defined in section samsung.android.control
+0x80c9002e (effectAeAvailableTargetFpsRanges) with type 1 (int32) defined in section samsung.android.control
+0x80c9002f (mfHdrEvCompensationList) with type 2 (float) defined in section samsung.android.control
+0x80c90030 (llHdrEvCompensationList) with type 2 (float) defined in section samsung.android.control
+0x80c90031 (factoryDramTestState) with type 0 (byte) defined in section samsung.android.control
+0x80c90032 (superSlowMotionAutoDetectRegions) with type 1 (int32) defined in section samsung.android.control
+0x80c90033 (superSlowMotionMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90034 (superSlowMotionTrigger) with type 1 (int32) defined in section samsung.android.control
+0x80c90035 (superSlowMotionState) with type 1 (int32) defined in section samsung.android.control
+0x80c90036 (bokehBlurStrength) with type 1 (int32) defined in section samsung.android.control
+0x80c90037 (bokehState) with type 1 (int32) defined in section samsung.android.control
+0x80c90038 (zoomInOutPhoto) with type 1 (int32) defined in section samsung.android.control
+0x80c90039 (latestPreviewTimestamp) with type 3 (int64) defined in section samsung.android.control
+0x80c9003a (repeatingRequestHint) with type 1 (int32) defined in section samsung.android.control
+0x80c9003b (requestHint) with type 1 (int32) defined in section samsung.android.control
+0x80c9003c (dualCameraDisable) with type 0 (byte) defined in section samsung.android.control
+0x80c9003d (beautyFaceRetouchLevel) with type 1 (int32) defined in section samsung.android.control
+0x80c9003e (beautyFaceSkinColor) with type 1 (int32) defined in section samsung.android.control
+0x80c9003f (sceneDetectionInfo) with type 3 (int64) defined in section samsung.android.control
+0x80c90040 (sunDetectionInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c90041 (bodyBeautyParameters) with type 1 (int32) defined in section samsung.android.control
+0x80c90042 (bodyBeautyBodyCount) with type 1 (int32) defined in section samsung.android.control
+0x80c90043 (strBvOffset) with type 1 (int32) defined in section samsung.android.control
+0x80c90044 (ssmRecordableImageCount) with type 1 (int32) defined in section samsung.android.control
+0x80c90045 (runningPhysicalId) with type 0 (byte) defined in section samsung.android.control
+0x80c90046 (dynamicShotCondition) with type 1 (int32) defined in section samsung.android.control
+0x80c90047 (dynamicShotHint) with type 1 (int32) defined in section samsung.android.control
+0x80c90048 (dynamicShotExtraInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c90049 (superNightShotMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9004a (stillCaptureProgress) with type 1 (int32) defined in section samsung.android.control
+0x80c9004b (hyperlapseTrigger) with type 1 (int32) defined in section samsung.android.control
+0x80c9004c (hyperlapseState) with type 1 (int32) defined in section samsung.android.control
+0x80c9004d (bokehSpecialEffectInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c9004e (bokehRelightLevel) with type 1 (int32) defined in section samsung.android.control
+0x80c9004f (bokehFocusedRects) with type 1 (int32) defined in section samsung.android.control
+0x80c90050 (recordingMaxFps) with type 1 (int32) defined in section samsung.android.control
+0x80c90051 (recordingMinFps) with type 1 (int32) defined in section samsung.android.control
+0x80c90052 (recordingDrMode) with type 0 (byte) defined in section samsung.android.control
+0x80c90053 (videoBeautyFace) with type 0 (byte) defined in section samsung.android.control
+0x80c90054 (swVideoStabilization) with type 0 (byte) defined in section samsung.android.control
+0x80c90055 (ssmShotMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90056 (swSuperVideoStabilization) with type 0 (byte) defined in section samsung.android.control
+0x80c90057 (lensDistortionCorrectionAvailableModes) with type 1 (int32) defined in section samsung.android.control
+0x80c90058 (lensDistortionCorrectionMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90059 (ssrmHint) with type 1 (int32) defined in section samsung.android.control
+0x80c9005a (specialFunctionsAvailableFpsRanges) with type 1 (int32) defined in section samsung.android.control
+0x80c9005b (cameraClient) with type 1 (int32) defined in section samsung.android.control
+0x80c9005c (dynamicSwVideoStabilization) with type 1 (int32) defined in section samsung.android.control
+0x80c9005d (multiFrame) with type 1 (int32) defined in section samsung.android.control
+0x80c9005e (samsungCamera) with type 0 (byte) defined in section samsung.android.control
+0x80c9005f (recordingHint) with type 0 (byte) defined in section samsung.android.control
+0x80c90060 (cameraPosition) with type 0 (byte) defined in section samsung.android.control
+0x80c90061 (factoryCamera) with type 0 (byte) defined in section samsung.android.control
+0x80c90062 (llsValue) with type 1 (int32) defined in section samsung.android.control
+0x80c90063 (lastAeValue) with type 3 (int64) defined in section samsung.android.control
+0x80c90064 (lastAwbValue) with type 2 (float) defined in section samsung.android.control
+0x80c90065 (cameraType) with type 1 (int32) defined in section samsung.android.control
+0x80c90066 (previousAe) with type 0 (byte) defined in section samsung.android.control
+0x80c90067 (samsungSDK) with type 0 (byte) defined in section samsung.android.control
+0x80c90068 (productColorInfo) with type 0 (byte) defined in section samsung.android.control
+0x80c90069 (captureMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9006a (personalPresetIndex) with type 1 (int32) defined in section samsung.android.control
+0x80c9006b (publishedIfeClk) with type 3 (int64) defined in section samsung.android.control
+0x80c9006c (publishedSensorWriteRate) with type 1 (int32) defined in section samsung.android.control
+0x80c9006d (bokehDualPreviewInfo) with type 0 (byte) defined in section samsung.android.control
+0x80c9006e (dynamicShotDeviceInfo) with type 3 (int64) defined in section samsung.android.control
+0x80c9006f (avspConnected) with type 1 (int32) defined in section samsung.android.control
+0x80c90070 (capturePhysicalId) with type 1 (int32) defined in section samsung.android.control
+0x80c90071 (transientCaptureAction) with type 1 (int32) defined in section samsung.android.control
+0x80c90072 (zoomLockState) with type 1 (int32) defined in section samsung.android.control
+0x80c90073 (zoomLockTrigger) with type 1 (int32) defined in section samsung.android.control
+0x80c90074 (aeExtraMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90075 (refFrameIndex) with type 1 (int32) defined in section samsung.android.control
+0x80c90076 (personalInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c90077 (moireDetectionRun) with type 0 (byte) defined in section samsung.android.control
+0x80c90078 (objectTrackingRegions) with type 1 (int32) defined in section samsung.android.control
+0x80c90079 (videoStreamSize) with type 1 (int32) defined in section samsung.android.control
+0x80c9007a (overHeatHint) with type 1 (int32) defined in section samsung.android.control
+0x80c9007b (recordingSuggestedMotionSpeedMode) with type 1 (int32) defined in section samsung.android.control
+0x80c9007c (cameraRunningDebugInfo) with type 0 (byte) defined in section samsung.android.control
+0x80c9007d (extendedAfInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c9007e (lensSuggestion) with type 1 (int32) defined in section samsung.android.control
+0x80c9007f (sdkAvailableFeatures) with type 1 (int32) defined in section samsung.android.control
+0x80c90080 (eventFinderMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90081 (eventFinderResult) with type 0 (byte) defined in section samsung.android.control
+0x80c90082 (nightIconState) with type 1 (int32) defined in section samsung.android.control
+0x80c90083 (nightModeSuggestion) with type 1 (int32) defined in section samsung.android.control
+0x80c90084 (unihalEnableMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90085 (stillCaptureAnalysis) with type 1 (int32) defined in section samsung.android.control
+0x80c90086 (compositionGuideMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90087 (compositionGuideTrigger) with type 1 (int32) defined in section samsung.android.control
+0x80c90088 (compositionGuideResult) with type 2 (float) defined in section samsung.android.control
+0x80c90089 (compositionGuideStatus) with type 1 (int32) defined in section samsung.android.control
+0x80c9008a (halFrcResults) with type 3 (int64) defined in section samsung.android.control
+0x80c9008b (objectDetectionResult) with type 1 (int32) defined in section samsung.android.control
+0x80c9008c (objectDetectionTrigger) with type 1 (int32) defined in section samsung.android.control
+0x80c9008d (actionShotResult) with type 3 (int64) defined in section samsung.android.control
+0x80c9008e (textDetectionInfo) with type 1 (int32) defined in section samsung.android.control
+0x80c9008f (unihalMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90090 (captureAvailableNotification) with type 0 (byte) defined in section samsung.android.control
+0x80c90091 (handGestureMode) with type 1 (int32) defined in section samsung.android.control
+0x80c90092 (handGestureResult) with type 1 (int32) defined in section samsung.android.control
+0x80c90093 (handGestureAvailableTypes) with type 1 (int32) defined in section samsung.android.control
+0x80ca0000 (imageUniqueId) with type 0 (byte) defined in section samsung.android.jpeg
+0x80ca0001 (imageDebugInfoApp4) with type 0 (byte) defined in section samsung.android.jpeg
+0x80ca0002 (imageDebugInfoApp5) with type 0 (byte) defined in section samsung.android.jpeg
+0x80ca0003 (availableThumbnailSizes) with type 1 (int32) defined in section samsung.android.jpeg
+0x80cb0000 (opticalStabilizationOperationMode) with type 1 (int32) defined in section samsung.android.lens
+0x80cb0001 (focusLensPos) with type 1 (int32) defined in section samsung.android.lens
+0x80cb0002 (focusLensPosStall) with type 1 (int32) defined in section samsung.android.lens
+0x80cb0003 (opticalStabilizationCoefficientValue) with type 1 (int32) defined in section samsung.android.lens
+0x80cc0000 (availableOpticalStabilizationOperationMode) with type 1 (int32) defined in section samsung.android.lens.info
+0x80cc0001 (horizontalViewAngles) with type 2 (float) defined in section samsung.android.lens.info
+0x80cc0002 (verticalViewAngle) with type 2 (float) defined in section samsung.android.lens.info
+0x80cc0003 (focalLengthIn35mmFilm) with type 1 (int32) defined in section samsung.android.lens.info
+0x80cc0004 (currentInfo) with type 1 (int32) defined in section samsung.android.lens.info
+0x80cc0005 (focusLensInfo) with type 1 (int32) defined in section samsung.android.lens.info
+0x80cd0000 (flipAvailableModes) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0001 (flipMode) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0002 (availableVideoConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0003 (availablePreviewStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0004 (availablePictureStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0005 (availableFullPreviewStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0006 (availableFullPictureStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0007 (availableCropPreviewStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0008 (availableCropPictureStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0009 (availableThumbnailStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd000a (availableHighSpeedVideoConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd000b (availableIrisStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd000c (availableMaxDigitalZoom) with type 2 (float) defined in section samsung.android.scaler
+0x80cd000d (availableMinDigitalZoom) with type 2 (float) defined in section samsung.android.scaler
+0x80cd000e (availableMaxDigitalZoomList) with type 2 (float) defined in section samsung.android.scaler
+0x80cd000f (availableMinDigitalZoomList) with type 2 (float) defined in section samsung.android.scaler
+0x80cd0010 (zoomRatio) with type 2 (float) defined in section samsung.android.scaler
+0x80cd0011 (zoomMapRatio) with type 2 (float) defined in section samsung.android.scaler
+0x80cd0012 (validImageRegion) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0013 (extraZoomPrevRegion) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0014 (availableVideoBeautyConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0015 (rawSensorInfo) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0016 (baseImageCoordinates) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0017 (availableSuperResolutionRawStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0018 (cropRegion) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd0019 (availableTetraPictureStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80cd001a (availableSubPictureStreamConfigurations) with type 1 (int32) defined in section samsung.android.scaler
+0x80ce0000 (availableDepthStreamConfigurations) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0001 (calibration) with type 0 (byte) defined in section samsung.android.depth
+0x80ce0002 (filterType) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0003 (depthAF) with type 0 (byte) defined in section samsung.android.depth
+0x80ce0004 (isSkipProcess) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0005 (toffps) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0006 (tofexposure) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0007 (info) with type 1 (int32) defined in section samsung.android.depth
+0x80ce0008 (info2) with type 1 (int32) defined in section samsung.android.depth
+0x80cf0000 (gain) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0001 (multiLuminances) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0002 (blackLevelPattern) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0003 (wdrExposureTime) with type 3 (int64) defined in section samsung.android.sensor
+0x80cf0004 (wdrSensitivity) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0005 (gyroState) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0006 (captureTotalGain) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0007 (drcRatio) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0008 (captureEv) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf0009 (streamType) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf000a (sensorFlipMode) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf000b (timestamp) with type 3 (int64) defined in section samsung.android.sensor
+0x80cf000c (sshdrEv) with type 1 (int32) defined in section samsung.android.sensor
+0x80cf000d (singleLuminance) with type 1 (int32) defined in section samsung.android.sensor
+0x80d00000 (gainRange) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00001 (sensorName) with type 0 (byte) defined in section samsung.android.sensor.info
+0x80d00002 (fullActiveArraySize) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00003 (cropActiveArraySize) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00004 (sensitivityRange) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00005 (physicalType) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00006 (driverSensorId) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00007 (highResolutionMode) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d00008 (exposureTimeRange) with type 3 (int64) defined in section samsung.android.sensor.info
+0x80d00009 (whiteLevel) with type 1 (int32) defined in section samsung.android.sensor.info
+0x80d10000 (currentRange) with type 1 (int32) defined in section samsung.android.led
+0x80d10001 (pulseDelayRange) with type 3 (int64) defined in section samsung.android.led
+0x80d10002 (pulseWidthRange) with type 3 (int64) defined in section samsung.android.led
+0x80d10003 (maxTimeRange) with type 1 (int32) defined in section samsung.android.led
+0x80d10004 (current) with type 1 (int32) defined in section samsung.android.led
+0x80d10005 (pulseDelay) with type 3 (int64) defined in section samsung.android.led
+0x80d10006 (pulseWidth) with type 3 (int64) defined in section samsung.android.led
+0x80d10007 (maxTime) with type 1 (int32) defined in section samsung.android.led
+0x80d20000 (availableSessionKeys) with type 1 (int32) defined in section samsung.android.request
+0x80d30000 (zoomRatio) with type 2 (float) defined in section samsung.android.uniplugin
+0x80d30001 (predictedAfRegions) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30002 (mfhdr) with type 0 (byte) defined in section samsung.android.uniplugin
+0x80d30003 (llhdr) with type 0 (byte) defined in section samsung.android.uniplugin
+0x80d30004 (superResolution) with type 0 (byte) defined in section samsung.android.uniplugin
+0x80d30005 (shotMode) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30006 (fps) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30007 (vdis) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30008 (hdr10Mode) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30009 (bokehRecordingHint) with type 0 (byte) defined in section samsung.android.uniplugin
+0x80d3000a (oisGain) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d3000b (objectTrackingIsDoneFlag) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d3000c (DebugInfoData) with type 3 (int64) defined in section samsung.android.uniplugin
+0x80d3000d (DebugInfoSize) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d3000e (sensorDimension) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d3000f (ShiftInfo) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30010 (frameworkCameraId) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30011 (isProbeTOFSensor) with type 0 (byte) defined in section samsung.android.uniplugin
+0x80d30012 (frameMotionState) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30013 (spinEffectRemainCount) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30014 (zoomEffectRemainCount) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30015 (predictedPetRegions) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30016 (requestedCameraNum) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30017 (moonDetectInfo) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30018 (activeTrackingPreviewROIResult) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d30019 (activeTrackingSelectedThumbNum) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d3001a (pictureSize) with type 1 (int32) defined in section samsung.android.uniplugin
+0x80d40000 (gyroValues) with type 2 (float) defined in section samsung.android.listener.gyro
+0x80d40001 (gyroTimestamp) with type 3 (int64) defined in section samsung.android.listener.gyro
+0x80d50000 (accelerometerValues) with type 2 (float) defined in section samsung.android.listener.accelerometer
+0x80d60000 (lightValues) with type 2 (float) defined in section samsung.android.listener.light
+0x80d70000 (rotationValues) with type 2 (float) defined in section samsung.android.listener.rotation
+0x80d80000 (hrmValues) with type 2 (float) defined in section samsung.android.listener.hrm
+0x80d90000 (light_irValues) with type 2 (float) defined in section samsung.android.listener.light_ir
+0x80da0000 (proximityValues) with type 2 (float) defined in section samsung.android.listener.proximity
+0x80db0000 (IsMounted) with type 1 (int32) defined in section samsung.android.ssm.info
+0x80db0001 (FlickerValue) with type 1 (int32) defined in section samsung.android.ssm.info
+0x80db0002 (FrcValue) with type 1 (int32) defined in section samsung.android.ssm.info
+0x80db0003 (FlickerI2C) with type 1 (int32) defined in section samsung.android.ssm.info
+0x80db0004 (FPS) with type 1 (int32) defined in section samsung.android.ssm.info
+0x80dc0000 (masterPhysicalId) with type 0 (byte) defined in section samsung.android.logicalMultiCamera
+0x80dc0001 (dualCalibration) with type 0 (byte) defined in section samsung.android.logicalMultiCamera
+0x80dd0000 (rgbSamples) with type 1 (int32) defined in section samsung.android.statistics
+0x80dd0001 (videoOptimizer) with type 1 (int32) defined in section samsung.android.statistics
+0x80dd0002 (3aExtraInfo) with type 1 (int32) defined in section samsung.android.statistics
+0x80dd0003 (specialSceneAe) with type 1 (int32) defined in section samsung.android.statistics
+0x80de0000 (memavailable) with type 3 (int64) defined in section samsung.android.meminfo
+0x80df0000 (dummy) with type 0 (byte) defined in section samsung.android.unihal
+0x80df0001 (versionInfo) with type 0 (byte) defined in section samsung.android.unihal
+0x80df0002 (videoMode) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0003 (videoVdisMode) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0004 (videoBokehMode) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0005 (videoBokehLevel) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0006 (videoSegmentationMode) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0007 (videoSegmentationRgbValue) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0008 (videoSegmentationBlurLevel) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0009 (videoSegmentationBgImgNum) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000a (videoAutoFramingMode) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000b (videoBeautyLevel) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000c (videoAvailableModes) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000d (videoAvailableVdisStreamConfigurations) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000e (videoAvailableBokehStreamConfigurations) with type 1 (int32) defined in section samsung.android.unihal
+0x80df000f (aeExposureCompensation) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0010 (debugInfoProcessedFilters) with type 0 (byte) defined in section samsung.android.unihal
+0x80df0011 (operationVerification) with type 1 (int32) defined in section samsung.android.unihal
+0x80df0012 (expectShootingMode) with type 1 (int32) defined in section samsung.android.unihal
+
+Donor ODM lib64/libAlgoProcess.so DT_NEEDED
+android.hardware.graphics.mapper@4.0.so
+android.hardware.graphics.common-V5-ndk.so
+android.hardware.graphics.allocator-V2-ndk.so
+libvndksupport.so
+libgralloctypes.so
+libqdMetaData.so
+vendor.qti.hardware.display.mapper@4.0.so
+libgralloc.qti.so
+vendor.qti.hardware.camera.offlinecamera-V2-ndk.so
+android.hardware.camera.common-V1-ndk.so
+libbinder_ndk.so
+libosenseaidlhalclient.so
+vendor.oplus.hardware.osense.client-V1-ndk.so
+libion.so
+libapsjpeg.so
+libapsexif.so
+liblog.so
+libcutils.so
+libutils.so
+libutilscallstack.so
+libmpbase.so
+libGLESv3.so
+libEGL.so
+libnativewindow.so
+libhidlbase.so
+libselinux.so
+libexif-jpeg-aps.so
+libalog.so
+libc++.so
+libc.so
+libm.so
+libdl.so
+Absent by basename in live partition and APEX lib64 inventory (libexif-jpeg-aps.so separately bundled in APK)
+android.hardware.graphics.common-V5-ndk.so
+vendor.qti.hardware.camera.offlinecamera-V2-ndk.so
+libosenseaidlhalclient.so
+vendor.oplus.hardware.osense.client-V1-ndk.so
+libapsjpeg.so
+libapsexif.so
+libexif-jpeg-aps.so
+libalog.so
+Selected original launch log lines
+12-14 11:39:31.598  4242  4242 I auditd  : type=1400 audit(0.0:12137): avc:  denied  { read } for  comm="re-initialized>" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=15663 scontext=u:r:opluscamera_app:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0 app=com.oplus.camera
+12-14 11:39:32.153  4242  4242 E AndroidRuntime: java.lang.NoClassDefFoundError: Failed resolution of: Lcom/oplus/ocs/camera/appinterface/adapter/CameraAdapterUtils;
+12-14 11:39:32.153  4242  4242 E AndroidRuntime: 	at com.oplus.ocs.camera.appinterface.adapter.CameraUnitUtils.initConfigData(CameraUnitUtils.java:2)
+12-14 11:39:32.153  4242  4242 E AndroidRuntime: 	at com.oplus.camera.configure.CameraConfig.B(CameraConfig.java:73)
+12-14 11:39:32.153  4242  4242 E AndroidRuntime: 	at com.oplus.camera.preset.MasterPresetDeferredImportProvider.onCreate(MasterPresetDeferredImportProvider.java:37)

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.jar
+*.apk
+*.so
+*.zip
+*.png
+*.jpg
+*.log
+out/
+sdk/
+.DS_Store
